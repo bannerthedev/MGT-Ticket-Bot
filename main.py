@@ -21,7 +21,7 @@ ticket_counter = 1
 
 # Build the embed and buttons for the menu
 def menu_embed():
-    e = discord.Embed(title="Community Support and Report Ticket Bot.", color=discord.Color.blurple())
+    e = discord.Embed(title="MGT Ticket Bot.", color=discord.Color.blurple())
     e.description = (
         "Open the ticket type that fits your issue best. Please read the Terms of Service before opening any ticket.\n"
         " before opening any ticket you need to know what you want. \n"
